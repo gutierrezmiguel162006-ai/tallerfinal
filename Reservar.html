@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estlos/Reserva.css">
+    <title>Reservas</title>
+    
+</head>
+<body>
+     <header class="header">
+
+        <div class="menu container">
+        <input type="checkbox" id="menu" />
+        <label for="menu">
+            <img src="" class="menu-icono" alt="">
+        </label>
+        <nav class="navbar">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="servicios.html">Servicios</a></li>
+                <li><a href="productos.html">Productos</a></li>
+                <li><a href="confirmacion-reserva.html">Reservar</a></li>
+                
+            </ul>
+        </nav>
+        </div>
+
+    <div class="form-container">
+        <h2>Reserva tu mesa</h2>
+
+        <form>
+            <label>Nombre:</label>
+            <input type="text" placeholder="Ingresa tu nombre" required>
+
+            <label>Correo:</label>
+            <input type="email" placeholder="Ingresa tu correo" required>
+
+            <label>Fecha:</label>
+            <input type="date" required>
+
+            <label>Hora:</label>
+            <input type="time" required>
+
+            <label>Personas:</label>
+            <input type="number" min="1" max="10" required>
+
+            <label>Mensaje:</label>
+            <textarea placeholder="Alguna solicitud especial"></textarea>
+
+
+            <a href="confirmacion-reserva.html"><button>enviar</button></a>
+        </form>
+    </div>
+
+</body>
+</html>
